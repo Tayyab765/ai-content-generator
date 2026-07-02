@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-bg text-text antialiased;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-bg;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary;
+}
+
+/* Image hover zoom effect */
+.image-zoom {
+  @apply transition-transform duration-300 ease-out;
+}
+
+.image-zoom:hover {
+  @apply scale-105;
+}
+
+/* Gradient button */
+.btn-gradient {
+  @apply bg-gradient-to-r from-primary via-orange-400 to-yellow-300;
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  @apply transition-all duration-300 ease-out;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Dark mode overrides (when `dark` class is applied to <html>) */
+.dark body {
+  background-color: #0b1220;
+  color: #e6eef6;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #0b1220;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Override common utility classes in dark mode so components follow dark theme */
+.dark .bg-white {
+  background-color: #071021 !important;
+}
+
+.dark .bg-sidebar {
+  background-color: #0f1a27 !important;
+}
+
+.dark .bg-bg {
+  background-color: #071021 !important;
+}
+
+.dark .text-text {
+  color: #e6eef6 !important;
+}
+
+.dark .border-border {
+  border-color: #21303a !important;
+}
+
+.dark .bg-primary {
+  background-color: #b37a5f !important;
+  color: #fff !important;
+}
+
+.dark .text-text\/70 {
+  color: rgba(230,238,246,0.7) !important;
+}
+
